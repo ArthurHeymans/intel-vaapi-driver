@@ -15,6 +15,9 @@ This is a fork with many changes, including but not limited to:
 
 The `NEWS` file contains a more detailed changelog.
 
+[✻] CTG/G45 H.264 decoding is experimental and disabled by default.
+
+
 # Release schedule
 
 This driver has a single digit count of planned releases, after that this driver will too be strictly
