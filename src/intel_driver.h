@@ -117,7 +117,6 @@ enum intel_debug_flags
 };
 
 extern uint32_t g_intel_debug_option_flags;
-
 #define ASSERT_RET(value, fail_ret) do {    \
 		if (!(value)) {                     \
 			if (unlikely(g_intel_debug_option_flags & INTEL_DEBUG_FLAGS_ASSERTS)) \
